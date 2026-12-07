@@ -1,0 +1,37 @@
+{
+  "generated_utc": "2026-12-07T17:01:58Z",
+  "latest_date": "2026-12-06",
+  "days_old": 1,
+  "latest_source": "GasBuddy calibrated to AAA",
+  "first_date": "2024-11-16",
+  "days": 743,
+  "sources": {
+    "aaa_aaagas": {
+      "ok": true,
+      "days": 723,
+      "latest": "2026-11-15"
+    },
+    "aaa_tracker": {
+      "ok": true,
+      "days": 24,
+      "latest": "2026-12-04"
+    },
+    "gasbuddy": {
+      "ok": true,
+      "days": 90,
+      "latest": "2026-12-06"
+    },
+    "eia_diesel": {
+      "ok": false,
+      "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+    }
+  },
+  "log": [
+    "source AAAGas: ok, 723 days, latest 2026-11-15",
+    "source american-gas-tracker: ok, 24 days, latest 2026-12-04",
+    "source GasBuddy (nathanqthai/gas_prices): ok, 90 days, latest 2026-12-06",
+    "source EIA weekly diesel: FAILED URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "calibration: 14 overlap days, 51 state offsets, last AAA day 2026-12-04",
+    "estimated days written: 2026-12-05 to 2026-12-06"
+  ]
+}
