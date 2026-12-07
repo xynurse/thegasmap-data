@@ -147,8 +147,12 @@ def eia_diesel():
 def try_source(name, fn, *a):
     try:
         v = fn(*a)
-        last = max(v) if v else None
-        note(f"source {name}: ok, {len(v)} days, latest {last}")
+        if v and isinstance(next(iter(v.values())), dict) and fn is eia_diesel:
+            last = max(max(s) for s in v.values())
+            note(f"source {name}: ok, {len(v)} regions, latest week {last}")
+        else:
+            last = max(v) if v else None
+            note(f"source {name}: ok, {len(v)} days, latest {last}")
         return v, {"ok": True, "days": len(v), "latest": last}
     except Exception as e:  # one dead source must never stop the run
         note(f"source {name}: FAILED {type(e).__name__}: {e}")
