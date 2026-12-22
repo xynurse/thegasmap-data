@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-22T09:36:08Z",
-  "latest_date": "2026-12-21",
-  "days_old": 1,
+  "generated_utc": "2026-12-22T20:36:03Z",
+  "latest_date": "2026-12-22",
+  "days_old": 0,
   "latest_source": "AAA",
   "first_date": "2024-11-16",
-  "days": 756,
+  "days": 757,
   "sources": {
     "aaa_aaagas": {
       "ok": true,
@@ -13,26 +13,26 @@
     },
     "aaa_tracker": {
       "ok": true,
-      "days": 34,
-      "latest": "2026-12-21"
+      "days": 35,
+      "latest": "2026-12-22"
     },
     "gasbuddy": {
       "ok": true,
       "days": 86,
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     },
     "eia_diesel": {
       "ok": true,
       "days": 8,
-      "latest": "2026-12-14"
+      "latest": "2026-12-21"
     }
   },
   "log": [
     "source AAAGas: ok, 723 days, latest 2026-11-15",
-    "source american-gas-tracker: ok, 34 days, latest 2026-12-21",
-    "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2026-12-21",
-    "source EIA weekly diesel: ok, 8 regions, latest week 2026-12-14",
-    "calibration: 14 overlap days, 51 state offsets, last AAA day 2026-12-21",
+    "source american-gas-tracker: ok, 35 days, latest 2026-12-22",
+    "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2026-12-22",
+    "source EIA weekly diesel: ok, 8 regions, latest week 2026-12-21",
+    "calibration: 14 overlap days, 51 state offsets, last AAA day 2026-12-22",
     "estimated days written: none new"
   ]
 }
