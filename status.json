@@ -1,25 +1,24 @@
 {
-  "generated_utc": "2026-12-26T09:08:02Z",
-  "latest_date": "2026-12-25",
-  "days_old": 1,
+  "generated_utc": "2026-12-26T19:08:35Z",
+  "latest_date": "2026-12-26",
+  "days_old": 0,
   "latest_source": "AAA",
   "first_date": "2024-11-16",
-  "days": 760,
+  "days": 761,
   "sources": {
     "aaa_aaagas": {
-      "ok": true,
-      "days": 723,
-      "latest": "2026-11-15"
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     "aaa_tracker": {
       "ok": true,
-      "days": 38,
-      "latest": "2026-12-25"
+      "days": 39,
+      "latest": "2026-12-26"
     },
     "gasbuddy": {
       "ok": true,
       "days": 86,
-      "latest": "2026-12-25"
+      "latest": "2026-12-26"
     },
     "eia_diesel": {
       "ok": true,
@@ -28,11 +27,11 @@
     }
   },
   "log": [
-    "source AAAGas: ok, 723 days, latest 2026-11-15",
-    "source american-gas-tracker: ok, 38 days, latest 2026-12-25",
-    "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2026-12-25",
+    "source AAAGas: FAILED HTTPError: HTTP Error 503: Backend.max_conn reached",
+    "source american-gas-tracker: ok, 39 days, latest 2026-12-26",
+    "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2026-12-26",
     "source EIA weekly diesel: ok, 8 regions, latest week 2026-12-21",
-    "calibration: 14 overlap days, 51 state offsets, last AAA day 2026-12-25",
+    "calibration: 14 overlap days, 51 state offsets, last AAA day 2026-12-26",
     "estimated days written: none new"
   ]
 }
