@@ -1,14 +1,15 @@
 {
-  "generated_utc": "2026-12-26T19:08:35Z",
+  "generated_utc": "2026-12-27T00:11:00Z",
   "latest_date": "2026-12-26",
-  "days_old": 0,
+  "days_old": 1,
   "latest_source": "AAA",
   "first_date": "2024-11-16",
   "days": 761,
   "sources": {
     "aaa_aaagas": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "days": 723,
+      "latest": "2026-11-15"
     },
     "aaa_tracker": {
       "ok": true,
@@ -27,7 +28,7 @@
     }
   },
   "log": [
-    "source AAAGas: FAILED HTTPError: HTTP Error 503: Backend.max_conn reached",
+    "source AAAGas: ok, 723 days, latest 2026-11-15",
     "source american-gas-tracker: ok, 39 days, latest 2026-12-26",
     "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2026-12-26",
     "source EIA weekly diesel: ok, 8 regions, latest week 2026-12-21",
