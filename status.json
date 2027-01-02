@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2027-01-01T21:29:41Z",
-  "latest_date": "2027-01-01",
+  "generated_utc": "2027-01-02T01:43:57Z",
+  "latest_date": "2027-01-02",
   "days_old": 0,
-  "latest_source": "AAA",
+  "latest_source": "GasBuddy calibrated to AAA",
   "first_date": "2024-11-16",
-  "days": 767,
+  "days": 768,
   "sources": {
     "aaa_aaagas": {
       "ok": true,
@@ -18,8 +18,8 @@
     },
     "gasbuddy": {
       "ok": true,
-      "days": 86,
-      "latest": "2027-01-01"
+      "days": 87,
+      "latest": "2027-01-02"
     },
     "eia_diesel": {
       "ok": true,
@@ -30,9 +30,9 @@
   "log": [
     "source AAAGas: ok, 723 days, latest 2026-11-15",
     "source american-gas-tracker: ok, 45 days, latest 2027-01-01",
-    "source GasBuddy (nathanqthai/gas_prices): ok, 86 days, latest 2027-01-01",
+    "source GasBuddy (nathanqthai/gas_prices): ok, 87 days, latest 2027-01-02",
     "source EIA weekly diesel: ok, 8 regions, latest week 2026-12-28",
     "calibration: 14 overlap days, 51 state offsets, last AAA day 2027-01-01",
-    "estimated days written: none new"
+    "estimated days written: 2027-01-02 to 2027-01-02"
   ]
 }
