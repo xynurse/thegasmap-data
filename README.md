@@ -1,5 +1,7 @@
 # thegasmap-data
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=us-state-gas-prices)
+
 Daily U.S. state gas price averages for [thegasmap.com](https://thegasmap.com), rebuilt automatically three times a day by GitHub Actions.
 
 ## Files
